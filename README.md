@@ -14,6 +14,28 @@ The platform integrates data analytics, SQL-based querying, data visualization, 
 
 It also features a natural-language Text-to-SQL assistant that allows users to ask business questions without manually writing SQL queries.
 
+## Application Screenshots
+
+### AI Business Assistant – Revenue Analysis
+
+The AI assistant explains why São Paulo (SP) generates the highest revenue, using supporting order and customer metrics alongside a revenue-by-state chart.
+
+![AI Business Assistant revenue analysis](Screenshots/ai-revenue-by-state.png)
+
+### AI Business Assistant – Funnel Conversion Analysis
+
+The assistant identifies the sale page as a potential conversion bottleneck and compares its sessions and orders with other product categories.
+
+![AI Business Assistant funnel conversion analysis](Screenshots/ai-funnel-conversion-analysis.png)
+
+### Supporting Data – Funnel Analysis
+
+The supporting results table displays sessions, orders, and conversion ratios for each page category, making the AI-generated insight easier to verify.
+
+![Funnel analysis supporting data](Screenshots/funnel-supporting-data.png)
+
+---
+
 ## Key Features
 
 ### 1. Executive Overview
@@ -105,14 +127,11 @@ Key capabilities:
 ## Project Structure
 
 ```text
-Funnel-to-Revenue-Analytics/
+AI-Powered Funnel and Product Analytics Platform for Revenue Intelligence/
 │
 ├── Data/
-│
 ├── Notebooks/
-│
 ├── Power BI/
-│
 ├── SQL/
 │
 ├── Streamlit/
@@ -121,8 +140,12 @@ Funnel-to-Revenue-Analytics/
 │   ├── requirements.txt
 │   └── .gitignore
 │
-├── funnel_backup.dump
+├── Screenshots/
+│   ├── ai-funnel-conversion-analysis.png
+│   ├── ai-revenue-by-state.png
+│   └── funnel-supporting-data.png
 │
+├── funnel_backup.dump
 └── README.md
 ```
 
