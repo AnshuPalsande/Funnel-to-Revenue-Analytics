@@ -105,6 +105,46 @@ Key capabilities:
 
 ---
 
+## Datasets and Data Sources
+
+This project uses two public datasets to analyse different parts of the e-commerce journey: transactional business performance and on-site customer browsing behaviour.
+
+### 1. Brazilian E-Commerce Public Dataset by Olist
+
+**Source:** [Kaggle – Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+This dataset contains approximately 100,000 orders placed on the Olist Store across Brazilian marketplaces between 2016 and 2018. It provides transactional and operational information across multiple related CSV tables, including:
+
+- Orders and order status.
+- Customers and customer locations.
+- Order items, products, and product categories.
+- Payments and payment methods.
+- Sellers and seller locations.
+- Customer reviews and geolocation information.
+
+**Used in this project for:** revenue and order analysis, customer behaviour, repeat-customer analysis, product performance, payment analysis, geographic revenue distribution, and delivery/operational analytics.
+
+**Dataset licence:** CC BY-NC-SA 4.0. Refer to the original Kaggle dataset page for the licence terms and attribution requirements.
+
+### 2. Clickstream Data for Online Shopping
+
+**Source:** [UCI Machine Learning Repository – Clickstream Data for Online Shopping](https://archive.ics.uci.edu/dataset/553/clickstream%2Bdata%2Bfor%2Bonline%2Bshopping)  
+**Kaggle mirror:** [Clickstream Data for Online Shopping](https://www.kaggle.com/datasets/tunguz/clickstream-data-for-online-shopping)
+
+This dataset contains 165,474 records of browsing activity from an online clothing store, collected over five months in 2008. It captures sequential clickstream behaviour and includes information such as session identifiers, click sequence, product category, clothing model, country, product colour, product price, page number, and the position of product photography on the page.
+
+**Used in this project for:** session and click analysis, page/category engagement, customer browsing journeys, funnel behaviour, geographic browsing patterns, and analysis of product photography placement.
+
+**Dataset licence:** CC BY 4.0, as stated by the UCI Machine Learning Repository.
+
+### How the Datasets Complement Each Other
+
+The Olist dataset provides the transactional view of e-commerce, while the clickstream dataset provides the behavioural view of online shopping sessions. Together, they support analysis of both business outcomes and browsing behaviour.
+
+The datasets originate from different sources, time periods, and store contexts. They are used as separate analytical sources in this project; their records should not be interpreted as belonging to the same customers or as a directly joined dataset.
+
+---
+
 ## Technology Stack
 
 | Category | Technologies |
